@@ -1,1 +1,1 @@
-footer
+[Скачать здесь ](https://github.com/Delo-Design/radicalform/releases/latest)footer
